@@ -1,2 +1,2 @@
-# ecommerce-sql-analysis
-E-commerce Data Analysis using SQL and PostgreSQL
+# marketplace-revenue-leakage-sql
+Marketplace Revenue Leakage and Gap Analysis using SQL and PostgreSQL
